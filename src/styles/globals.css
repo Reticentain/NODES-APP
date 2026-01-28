@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+:root {
+  /* Default Theme: Dark Pink */
+  --color-bg-50: #6b0524;
+  /* Very dark pink background */
+  --color-bg-100: #831843;
+  --color-bg-200: #9d174d;
+  --color-bg-300: #be185d;
+  --color-bg-500: #db2777;
+  /* Standard Pink */
+
+  --color-primary-50: #fdf2f8;
+  --color-primary-100: #fce7f3;
+  --color-primary-200: #fbcfe8;
+  --color-bg-950: #2a0b14;
+  /* Deep tinted background */
+  --color-bg-900: #3d0f1d;
+  /* Slightly lighter */
+  --color-primary-500: #ec4899;
+  --color-primary-600: #db2777;
+  --color-primary-glow: rgba(236, 72, 153, 0.5);
+  --color-surface: #1f0810;
+  /* Very dark pink tint */
+  --color-surface-hover: #3a0e1c;
+  --color-border: #831843;
+  --color-text: #fce7f3;
+  --color-text-muted: #fbcfe8;
+}
+
+/* Light Mode Overrides - Softer, less bright */
+.light {
+  --color-bg-50: #fdf2f8;
+  --color-bg-950: #fff1f2;
+  /* Soft pinkish white */
+  --color-bg-900: #ffe4e6;
+  --color-primary-500: #ec4899;
+  --color-primary-600: #db2777;
+  --color-primary-glow: rgba(236, 72, 153, 0.2);
+  --color-surface: #ffffff;
+  --color-surface-hover: #fff0f5;
+  --color-border: #f9a8d4;
+  --color-text: #831843;
+  --color-text-muted: #9d174d;
+}
+
+/* Color Themes */
+.theme-pink {
+  --color-primary-500: #ec4899;
+  --color-primary-600: #db2777;
+  --color-primary-glow: rgba(236, 72, 153, 0.5);
+}
+
+/* Theme: Blue */
+.theme-blue {
+  --color-bg-50: #0c4a6e;
+  --color-bg-950: #020617;
+  /* Deep blue/slate */
+  --color-primary-500: #0ea5e9;
+  --color-surface: #0f172a;
+  --color-border: #0369a1;
+  --color-text: #e0f2fe;
+  --color-primary-600: #0284c7;
+  --color-primary-glow: rgba(14, 165, 233, 0.5);
+}
+
+.theme-blue.light {
+  --color-bg-950: #f0f9ff;
+  --color-surface: #ffffff;
+  --color-border: #7dd3fc;
+  --color-text: #0c4a6e;
+}
+
+/* Theme: Green */
+.theme-green {
+  --color-bg-50: #064e3b;
+  --color-bg-950: #022c22;
+  --color-primary-500: #22c55e;
+  --color-surface: #052e16;
+  --color-border: #15803d;
+  --color-text: #dcfce7;
+  --color-primary-600: #16a34a;
+  --color-primary-glow: rgba(34, 197, 94, 0.5);
+}
+
+.theme-green.light {
+  --color-bg-950: #f0fdf4;
+  --color-surface: #ffffff;
+  --color-border: #86efac;
+  --color-text: #14532d;
+}
+
+/* Theme: Purple */
+.theme-purple {
+  --color-bg-50: #581c87;
+  --color-bg-950: #1e0533;
+  --color-primary-500: #a855f7;
+  --color-surface: #2e1065;
+  --color-border: #7e22ce;
+  --color-text: #f3e8ff;
+  --color-primary-600: #9333ea;
+  --color-primary-glow: rgba(168, 85, 247, 0.5);
+}
+
+.theme-purple.light {
+  --color-bg-950: #faf5ff;
+  --color-surface: #ffffff;
+  --color-border: #d8b4fe;
+  --color-text: #581c87;
+}
+
+/* Theme: Orange */
+.theme-orange {
+  --color-bg-50: #7c2d12;
+  --color-bg-950: #280b02;
+  --color-primary-500: #f97316;
+  --color-surface: #431407;
+  --color-border: #c2410c;
+  --color-text: #ffedd5;
+  --color-primary-600: #ea580c;
+  --color-primary-glow: rgba(249, 115, 22, 0.5);
+}
+
+.theme-orange.light {
+  --color-bg-950: #fff7ed;
+  --color-surface: #ffffff;
+  --color-border: #fdba74;
+  --color-text: #7c2d12;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-bg-950);
+  color: var(--color-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* React Flow Theming */
+.react-flow__node {
+  border: none;
+}
+
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: var(--color-primary-500);
+  border: 2px solid var(--color-bg-950);
+  box-shadow: 0 0 10px var(--color-primary-glow);
+}
+
+.react-flow__controls {
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  border: none;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.react-flow__controls-button:hover {
+  background: var(--color-surface-hover);
+}
+
+.react-flow__controls-button:last-child {
+  border-bottom: none;
+}
+
+.react-flow__controls-button svg {
+  fill: currentColor;
+}
+
+.react-flow__attribution {
+  background: rgba(30, 41, 59, 0.5);
+  padding: 2px 5px;
+  border-radius: 4px;
+  color: var(--color-text-muted);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-500);
+}
